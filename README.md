@@ -1,0 +1,1 @@
+# A toy version of something like Cursor.
